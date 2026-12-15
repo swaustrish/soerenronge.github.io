@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://swaustrish.github.io/soerenronge.github.io/sitemap.xml
