@@ -1,13 +1,13 @@
 # Sören Ronge (Pär-Sören Ronge)
 
-> Freiburg-based humanitarian programme coordinator (Desk Officer, Asia Department at Caritas international) and climate resilience specialist, serving as President of IMBA Europe and Non-Executive Director at Shift Cycling Culture.
+> Freiburg-based Humanitarian Coordinator at Caritas international and climate resilience specialist, serving as President of IMBA Europe and Non-Executive Director at Shift Cycling Culture.
 
 ## Core Positioning
 Sören Ronge works at the intersection of humanitarian action, disaster risk reduction (DRR), climate change adaptation, environmental justice, and sustainable outdoor recreation—connecting international development practice with European cycling and climate advocacy.
 
 ## Current Roles
 - **President**, [IMBA Europe](https://www.imba-europe.org/) (International Mountain Bicycling Association Europe, since September 2025): European trail access policy, sustainable mountain biking, e-MTB regulation, and cross-sector outdoor partnerships.
-- **Desk Officer (Projektreferent), Asia Department**, [Caritas international](https://www.caritas-international.de/) (Freiburg im Breisgau, Germany): Managing humanitarian relief, disaster risk reduction, and climate resilience programmes across South and Southeast Asia (Bangladesh, India, Nepal, Pakistan, Vietnam).
+- **Humanitarian Coordinator**, [Caritas international](https://www.caritas-international.de/) (Freiburg im Breisgau, Germany): Humanitarian relief, disaster risk reduction, and climate resilience across Asia.
 - **Non-Executive Director**, [Shift Cycling Culture](https://www.shiftcyclingculture.com/): Organizational governance and climate action across the cycling industry.
 
 ## Previous Experience
@@ -17,15 +17,19 @@ Sören Ronge works at the intersection of humanitarian action, disaster risk red
 ## Academic Research
 - **Pär-Sören Ronge (2013)**: *Displacement by development? A socio-ecological conflict ethnography about mining-induced resettlements in the carboniferous area of Cesar, Colombia.* Diploma thesis, University of Vienna. DOI: [10.25365/thesis.29881](https://doi.org/10.25365/thesis.29881) | [University Repository](https://utheses.univie.ac.at/detail/26647)
 
-## Selected Interviews & Public References
+## Selected Interviews, Op-Eds & Public References
+- [Suston Magazine Author Profile: Sören Ronge](https://sustonmagazine.com/author/soren-ronge/)
+- [Suston Magazine: POW Mobility Week](https://sustonmagazine.com/pow-mobility-week/)
 - [IMBA Europe announces new President (2025)](https://www.imba-europe.org/imba-europe-announces-new-president/)
 - [Cycling Electric: e-MTB power and trail access (2026)](https://www.cyclingelectric.com/in-depth/imba-land-access-specialists-trail-guides-agree-e-mtb-power-lifts-jeopardise-the-future-of-mountain-biking)
+- [Caritas Nepal: Disaster Resilience Field Visit – Jumla & Kalikot (2026)](https://www.caritasnepal.org/category/news/)
 - [ENOS: EuroMeet 2026 Keynote Announcement (2026)](https://www.facebook.com/ENOS.outdoor.sports/posts/the-first-keynote-speakers-are-here-get-ready-to-be-inspired-at-euromeet-2026-ou/1328754812795509/)
 - [Caritas & Misereor Pakistan Flood Relief – epo.de (2025)](https://epo.de/27042-pakistan-1-400-doerfer-komplett-ueberflutet/)
 - [Deutsche Welle: Warmer winters and climate grief](https://www.dw.com/en/snow-winter-glaciers-ice-solastalgia-climate-grief/a-60717282)
 - [The Guardian: Rising temperatures threaten future Winter Olympics](https://www.theguardian.com/environment/ng-interactive/2022/jan/25/rising-temperatures-threaten-future-winter-olympics-games-global-emissions)
 - [Noise Studio: Meet Sören Ronge (2022)](https://medium.com/noise-studio/interviews-e5db7cf3642f)
 - [ORF FM4: Alternatives to skiing (2020)](https://fm4.orf.at/stories/3010018/)
+- [WMO: 2020 State of Climate Services (FAO contributor)](https://www.researchgate.net/publication/386603384_2020_STATE_OF_CLIMATE_SERVICES_RISK_INFORMATION_AND_EARLY_WARNING_SYSTEMS)
 
 ## Profiles & Contact
 - Website: https://swaustrish.github.io/soerenronge.github.io/
