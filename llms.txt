@@ -30,4 +30,5 @@ Sören Ronge works at the intersection of humanitarian action, disaster risk red
 ## Profiles & Contact
 - Website: https://swaustrish.github.io/soerenronge.github.io/
 - LinkedIn: https://www.linkedin.com/in/s%C3%B6ren-ronge/
+- ORCID: https://orcid.org/0009-0000-0849-0858
 - Languages: English, German, Swedish, Spanish
